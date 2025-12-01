@@ -66,5 +66,3 @@ O experimento respondeu à pergunta central: **"Misturar métodos é melhor que 
 
 ---
 
-**Autor:** [Seu Nome]
-*Baseado nos estudos da trilha de Machine Learning do DataCamp.*
